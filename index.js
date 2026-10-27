@@ -6,7 +6,7 @@ const numbers = [4, 5, 6, 7, 8, 9, 10];
 // es decir, cada número elevado a sí mismo con el operador ** de potencia.
 const elevados = () => numbers.map((n) => n ** n);
 
-console.log(elevados);
+console.log(elevados());
 
 //2.- Dado el array foodList con valor ['Pizza', 'Ramen', 'Paella', 'Entrecot'], generar un segundo array que consiga generar de salida el resultado esperado.
 /*
@@ -148,6 +148,6 @@ const books = [
 // (acumulador inicial 0): 20 + 40 = 60.
 const result9 = books
   .filter((book) => book.category === 'code')
-  .reduce((acc, curr) => acc + curr.price, 0);
+  .reduce((total, book) => total + book.price, 0);
 
 console.log(result9);
